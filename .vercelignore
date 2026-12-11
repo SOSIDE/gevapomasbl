@@ -1,0 +1,5 @@
+# Seul le site statique est envoye a Vercel.
+/*
+!/site
+!/vercel.json
+/site/src

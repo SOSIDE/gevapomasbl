@@ -1,0 +1,17 @@
+# Depot public : liste blanche. Tout est exclu sauf les livrables.
+# Les documents officiels, contrats, formulaires, fichiers Excel et drcschool restent en local.
+/*
+!/.gitignore
+!/.vercelignore
+!/vercel.json
+!/README.md
+!/branding/
+!/site/
+!/projet/
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.vercel
+~$*
